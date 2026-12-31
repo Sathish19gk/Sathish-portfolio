@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sathish K | Java Full Stack Developer</title>
+<meta property="og:title" content="Sathish K | Java Full Stack Developer">
+<meta property="og:description" content="Java, Spring Boot, React.js, MySQL and REST APIs. BE CSE, Class of 2026.">
+<meta property="og:type" content="website">
+<meta name="description" content="Portfolio of Sathish K, BE CSE Class of 2026 and Java Full Stack Developer skilled in Java, Spring Boot, React.js, MySQL and REST APIs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f6bff'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ESK%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#070b18;--card:#0f1630;--line:#222d52;--text:#f3f6ff;--muted:#a9b4d0;--blue:#2f6bff;--cyan:#35d6f5;--violet:#9b7bff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(1100px,100% - 40px);margin:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:30;background:var(--blue);padding:8px 14px}
+/* Navigation */
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,24,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font-weight:800;letter-spacing:.06em}
+#menuBtn{background:none;border:0;color:var(--text);font-size:1.4rem;width:44px;height:44px;cursor:pointer}
+#menu{display:none;list-style:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px}
+#menu.open{display:block}
+#menu a{display:block;padding:10px 0;color:var(--muted)}
+#menu a:hover,#menu a.active{color:var(--cyan)}
+/* Hero */
+.hero{display:grid;gap:40px;padding:64px 0 80px;align-items:center}
+.badge{display:inline-block;border:1px solid var(--cyan);color:var(--cyan);border-radius:99px;padding:5px 14px;font-size:.85rem}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.1;margin:18px 0 8px;font-weight:800}
+.role{font-size:clamp(1.25rem,3.5vw,1.8rem);font-weight:700;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.muted{color:var(--muted)}
+.hero p.muted{max-width:34rem;margin:14px 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font:700 .95rem inherit;font-family:inherit;cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.primary{background:var(--blue);border-color:var(--blue)}
+.icon{width:46px;padding:0;font-size:1.25rem}
+#note{color:var(--cyan);min-height:1.7em;margin-top:8px}
+/* Signature element: the full-stack request path */
+.stack{list-style:none;background:linear-gradient(160deg,#131d44,var(--card));border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 30px 70px rgba(47,107,255,.18)}
+.stack li{display:flex;gap:16px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.stack li+li{margin-top:30px;position:relative}
+.stack li+li::before{content:"";position:absolute;left:31px;top:-31px;height:30px;width:2px;background:linear-gradient(var(--cyan),var(--violet))}
+.stack i{font-size:1.6rem;color:var(--cyan);width:32px;text-align:center}
+.stack small{display:block;color:var(--muted)}
+/* Sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:28px;line-height:1.2}
+h3{font-size:1.1rem;margin-bottom:12px}
+.grid{display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:.9rem;background:var(--bg)}
+.tags i{color:var(--cyan);margin-right:7px}
+.project{display:flex;flex-direction:column;gap:16px;border-top:4px solid var(--blue);transition:transform .25s,box-shadow .25s}
+.project:nth-child(2){border-top-color:var(--violet)}
+.project:hover{transform:translateY(-6px);box-shadow:0 20px 45px rgba(47,107,255,.2)}
+.project h3{font-size:1.4rem;margin:0;line-height:1.35}
+.project .btn{margin-top:auto;align-self:flex-start}
+/* Contact */
+input,textarea{width:100%;margin:6px 0 2px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+[aria-invalid="true"]{border-color:#ff7a90}
+.error{display:block;color:#ff7a90;font-size:.85rem;min-height:1.5em}
+.links a{display:flex;gap:12px;align-items:center;padding:12px 0;overflow-wrap:anywhere}
+.links a:hover{color:var(--cyan)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.js .reveal.show{opacity:1;transform:none}
+@media(min-width:760px){
+ .two{grid-template-columns:1fr 1fr}
+ #menuBtn{display:none}
+ #menu{display:flex;gap:28px;position:static;border:0;padding:0;background:none}
+}
+@media(min-width:900px){.hero{grid-template-columns:1.25fr .9fr;padding:96px 0 112px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="logo" href="#home">SATHISH K</a>
+  <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  <ul id="menu">
+   <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+   <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main id="main">
+ <div id="home" class="wrap hero">
+  <div>
+   <span class="badge">BE CSE 2026 | Open to Opportunities</span>
+   <h1>Hi, I’m Sathish K</h1>
+   <p class="role">Java Full Stack Developer</p>
+   <p class="muted">I build web applications with Java, Spring Boot, React.js and MySQL, and I’m ready to start my software development career. Based in Chennai, open to roles in Chennai and Bengaluru.</p>
+   <div class="actions">
+    <a class="btn primary" href="#projects">View My Projects</a>
+    <button class="btn" id="resume"><i class="fa-solid fa-download" aria-hidden="true"></i>Download Resume</button>
+    <a class="btn icon" href="https://github.com/Sathish19gk" target="_blank" rel="noopener" aria-label="Sathish K on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+    <a class="btn icon" href="https://www.linkedin.com/in/sathish1904" target="_blank" rel="noopener" aria-label="Sathish K on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+   </div>
+   <p id="note" role="status"></p>
+  </div>
+  <ul class="stack" aria-label="My full stack">
+   <li><i class="fa-brands fa-react" aria-hidden="true"></i><div><b>React.js</b><small>Responsive user interfaces</small></div></li>
+   <li><i class="fa-brands fa-java" aria-hidden="true"></i><div><b>Java and Spring Boot</b><small>REST APIs with JWT authentication</small></div></li>
+   <li><i class="fa-solid fa-database" aria-hidden="true"></i><div><b>MySQL</b><small>Relational data storage</small></div></li>
+  </ul>
+ </div>
+
+ <section id="about"><div class="wrap reveal">
+  <h2>About me</h2>
+  <div class="grid two">
+   <p class="muted">I’m a Java Full Stack Developer from the BE Computer Science and Engineering Class of 2026 at T.J. Institute of Technology, Chennai. I enjoy turning a requirement into a working web application, from the screen a user sees to the data behind it.</p>
+   <p class="muted">My knowledge covers backend development in Java and Spring Boot, frontend work with React.js, database management in MySQL and REST API development. I also explore Generative AI with Python. I’m looking for an entry-level software developer role where I can contribute and keep learning.</p>
+  </div>
+ </div></section>
+
+ <section id="skills"><div class="wrap reveal">
+  <h2>Technical skills</h2>
+  <div class="grid two">
+   <div class="card"><h3>Programming languages</h3><ul class="tags"><li><i class="fa-brands fa-java" aria-hidden="true"></i>Java</li><li><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</li><li><i class="fa-brands fa-python" aria-hidden="true"></i>Python</li><li><i class="fa-solid fa-database" aria-hidden="true"></i>SQL</li></ul></div>
+   <div class="card"><h3>Backend development</h3><ul class="tags"><li><i class="fa-brands fa-java" aria-hidden="true"></i>Java</li><li><i class="fa-solid fa-leaf" aria-hidden="true"></i>Spring Boot</li><li><i class="fa-solid fa-plug" aria-hidden="true"></i>REST APIs</li><li><i class="fa-solid fa-key" aria-hidden="true"></i>JWT Authentication</li><li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>Spring Security</li></ul></div>
+   <div class="card"><h3>Frontend development</h3><ul class="tags"><li><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</li><li><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</li><li><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</li><li><i class="fa-brands fa-react" aria-hidden="true"></i>React.js</li><li><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</li></ul></div>
+   <div class="card"><h3>Database and tools</h3><ul class="tags"><li><i class="fa-solid fa-database" aria-hidden="true"></i>MySQL</li><li><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git</li><li><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</li></ul></div>
+  </div>
+ </div></section>
+
+ <section id="projects"><div class="wrap reveal">
+  <h2>Featured projects</h2>
+  <div class="grid two">
+   <article class="card project">
+    <h3>On Demand Motor Repairs Platform</h3>
+    <p class="muted">My final-year project: customers can register, book motor repair services and track requests, with separate customer, mechanic and admin workflows, JWT login and role-based access.</p>
+    <ul class="tags"><li>React.js</li><li>Spring Boot</li><li>MySQL</li><li>REST APIs</li><li>JWT Authentication</li></ul>
+    <a class="btn" href="https://github.com/Sathish19gk/ON-DEMAND-MOTOR-REPAIRS-PLATFORM" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>View repository on GitHub</a>
+   </article>
+   <article class="card project">
+    <h3>Chatwithpdf</h3>
+    <p class="muted">An AI-powered application that lets users ask questions about PDF documents in conversation, using Generative AI and Retrieval-Augmented Generation concepts.</p>
+    <ul class="tags"><li>Python</li><li>Generative AI</li><li>RAG</li></ul>
+    <a class="btn" href="https://github.com/Sathish19gk/Chatwithpdf" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>View repository on GitHub</a>
+   </article>
+  </div>
+ </div></section>
+
+ <section id="education"><div class="wrap reveal">
+  <h2>Education</h2>
+  <div class="card">
+   <h3>Bachelor of Engineering in Computer Science and Engineering</h3>
+   <p>T.J. Institute of Technology, Chennai</p>
+   <p class="muted">Class of 2026. CGPA: <b>7.84</b></p>
+  </div>
+ </div></section>
+
+ <section id="contact"><div class="wrap reveal">
+  <h2>Let’s connect</h2>
+  <div class="grid two">
+   <div class="links">
+    <p class="muted">Hiring for an entry-level developer role? I’d be glad to hear from you.</p>
+    <a href="https://www.linkedin.com/in/sathish1904" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>linkedin.com/in/sathish1904</a>
+    <a href="https://github.com/Sathish19gk" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>github.com/Sathish19gk</a>
+    <a id="mail" href="mailto:kgsathish09@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>kgsathish09@gmail.com</span></a>
+   </div>
+   <form id="form" class="card" novalidate>
+    <label for="name">Your name</label><input id="name" autocomplete="name" aria-describedby="nameErr"><span class="error" id="nameErr"></span>
+    <label for="email">Your email</label><input id="email" type="email" autocomplete="email" aria-describedby="emailErr"><span class="error" id="emailErr"></span>
+    <label for="message">Message</label><textarea id="message" rows="4" aria-describedby="messageErr"></textarea><span class="error" id="messageErr"></span>
+    <button class="btn primary" type="submit">Open email draft</button>
+    <p id="status" class="muted" role="status"></p>
+   </form>
+  </div>
+ </div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Sathish K. All Rights Reserved.</span></div></footer>
+
+<script>
+const EMAIL = "kgsathish09@gmail.com";
+const RESUME_URL = "Sathish_K_Resume.pdf";
+
+const $ = id => document.getElementById(id);
+
+// Mobile menu
+const menu = $("menu"), menuBtn = $("menuBtn");
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", open);
+}
+menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
+});
+
+// Active navigation link
+const links = [...menu.querySelectorAll("a")];
+function markActive() {
+  let current = "home";
+  links.forEach(a => {
+    const id = a.hash.slice(1);
+    if ($(id).getBoundingClientRect().top <= 140) current = id;
+  });
+  if (innerHeight + scrollY >= document.body.scrollHeight - 4) current = "contact";
+  links.forEach(a => a.classList.toggle("active", a.hash === "#" + current));
+}
+addEventListener("scroll", markActive, { passive: true });
+markActive();
+
+// Scroll reveal
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("show"); io.unobserve(en.target); }
+  }), { threshold: 0.08 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+}
+
+// Resume button
+$("resume").addEventListener("click", () => {
+  if (!RESUME_URL) { $("note").textContent = "The resume will be available soon."; return; }
+  const a = document.createElement("a");
+  a.href = RESUME_URL; a.download = ""; a.click();
+});
+
+// Email link
+if (EMAIL) {
+  $("mail").href = "mailto:" + EMAIL;
+  $("mail").querySelector("span").textContent = EMAIL;
+}
+
+// Contact form validation and mailto draft
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const rules = {
+    name: v => v.length >= 2 ? "" : "Enter your name (at least 2 characters).",
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "" : "Enter a valid email address.",
+    message: v => v.length >= 10 ? "" : "Write a message of at least 10 characters."
+  };
+  let firstBad = null;
+  for (const [id, check] of Object.entries(rules)) {
+    const field = $(id), msg = check(field.value.trim());
+    $(id + "Err").textContent = msg;
+    field.setAttribute("aria-invalid", Boolean(msg));
+    if (msg && !firstBad) firstBad = field;
+  }
+  $("status").textContent = "";
+  if (firstBad) { firstBad.focus(); return; }
+  if (!EMAIL) { $("status").textContent = "Email is not set up yet. Please message me on LinkedIn."; return; }
+  const subject = encodeURIComponent("Portfolio enquiry from " + $("name").value.trim());
+  const body = encodeURIComponent($("message").value.trim() + "\n\nReply to: " + $("email").value.trim());
+  location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+  $("status").textContent = "Your email app should open with the draft. Press send there.";
+});
+</script>
+</body>
+</html>
