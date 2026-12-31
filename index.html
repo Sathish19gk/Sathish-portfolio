@@ -40,11 +40,11 @@ h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.1;margin:18px 0 8px;font-wei
 .btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font:700 .95rem inherit;font-family:inherit;cursor:pointer;transition:transform .2s,border-color .2s}
 .btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
 .primary{background:var(--blue);border-color:var(--blue)}
-.icon{width:auto;min-width:0;flex:0 1 auto;padding:0 14px;font-size:.95rem;overflow:hidden;white-space:nowrap}
-.icon i{font-size:1.15rem;line-height:1;flex:0 0 auto}
+.icon{width:46px;min-width:46px;height:46px;flex:0 0 46px;padding:0;gap:0;overflow:hidden}
+.icon i{font-size:1.35rem;line-height:1;flex:0 0 auto}
 .actions{max-width:100%}
 .actions .btn{max-width:100%;min-width:0}
-@media(max-width:480px){.actions{gap:10px}.btn{padding:0 14px;font-size:.9rem}.icon{flex:1 1 0;padding:0 10px}}
+@media(max-width:480px){.actions{gap:10px}.btn{padding:0 14px;font-size:.9rem}.icon{flex:0 0 46px;padding:0}}
 #note{color:var(--cyan);min-height:1.7em;margin-top:8px}
 /* Signature element: the full-stack request path */
 .stack{list-style:none;background:linear-gradient(160deg,#131d44,var(--card));border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 30px 70px rgba(47,107,255,.18)}
@@ -109,8 +109,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;
    <div class="actions">
     <a class="btn primary" href="#projects">View My Projects</a>
     <button class="btn" id="resume"><i class="fa-solid fa-download" aria-hidden="true"></i>Download Resume</button>
-    <a class="btn icon" href="https://github.com/Sathish19gk" target="_blank" rel="noopener" aria-label="Sathish K on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
-    <a class="btn icon" href="https://www.linkedin.com/in/sathish1904" target="_blank" rel="noopener" aria-label="Sathish K on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+    <a class="btn icon" href="https://github.com/Sathish19gk" target="_blank" rel="noopener" aria-label="Sathish K on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+    <a class="btn icon" href="https://www.linkedin.com/in/sathish1904" target="_blank" rel="noopener" aria-label="Sathish K on LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
    </div>
    <p id="note" role="status"></p>
   </div>
